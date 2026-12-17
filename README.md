@@ -10,7 +10,7 @@
 
 I build end-to-end consumer software, edge infrastructure, and applied AI tooling.
 
-Most of what I ship lives in private repositories: a portfolio of production iOS, watchOS, and cross-platform mobile apps, multi-tenant backends, structured data ingestion pipelines, and internal coding-agent workflows. What is public here is a small slice of open-source tools and engineering experiments.
+Most of what I ship lives in private repositories: a portfolio of production iOS, watchOS, and cross-platform mobile apps, multi-tenant backends, structured data ingestion pipelines, and internal coding-agent workflows.
 
 ### What I Ship & Work On
 
@@ -18,13 +18,6 @@ Most of what I ship lives in private repositories: a portfolio of production iOS
 - **Applied AI & Agentic Systems:** Guarded autonomous coding workflows, strict schema-validated multi-provider inference, local and remote GPU model serving, and multimodal vision/audio pipelines.
 - **Backend, Edge & Data:** `TypeScript`, `Cloudflare Workers`, `D1`, `PostgreSQL`, `SQLite`, `Python`, `.NET`. Multi-tenant APIs, real-time device sync, and multi-source technical data pipelines.
 - **Low-Level & Hardware Bridges:** `C++`, Windows kernel-level driver and memory internals, `BLE`/OBD vehicle diagnostics, and external camera/network protocols.
-
-### Selected Public Work
-
-| Project | Focus |
-| :--- | :--- |
-| **[AegisLane](https://github.com/semih-karakaya/aegislane)** | Command-level guardrail and lane-locked autonomous workflow mode for coding agents (`OpenCode` & `Kilo Code`). |
-| **[RescueGrid AI](https://github.com/semih-karakaya/rescuegrid-ai)** | Multi-provider incident-response benchmark comparing strict schema-validated agent branches across Cerebras Gemma and Gemini. |
 
 ### Elsewhere
 
